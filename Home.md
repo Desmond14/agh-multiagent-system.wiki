@@ -8,15 +8,16 @@ Projekt oprócz elementu badawczego zakłada stworzenie prostego interfejsu graf
 
 ### Założenia
 * Zakładamy, że jeden uczestnik ruchu drogowego porusza się tylko w jednym kierunku jednowymiarowej przestrzeni (nie ma możliwości cofania się).
-* Istnieją dwie przecinające się przestrzenie jednowymiarowe (proste lub dla uproszczenia odcinki), po których poruszają się uczestnicy ruchu drogowego.
+* Istnieją dwie przecinające się przestrzenie jednowymiarowe (proste lub dla uproszczenia odcinki), po których poruszają się uczestnicy ruchu drogowego - co ma być prostą reprezentacją skrzyżowania.
 * Przestrzeń jest ciągła, czas dyskretny.
 * Każdy z uczestników ruchu drogowego posiada pewną długość (nie jest jedynie punktem).
 * W każdej jednostce czasu każdy uczestnik ruchu drogowego podejmuje decyzje na podstawie analizy zachowania 
-pozostałych uczestników o tym, o ile porusza się do przodu (i czy w ogóle).
+pozostałych uczestników o tym, o ile porusza się do przodu (i czy w ogóle). Decyzja taka ma zależeć także od przypisanego uczestnikowi ruchu zachowania.
 * Poruszanie się po przestrzeni powinno przyblizać faktyczny ruch samochodowy, tzn. każdy uczestnik ma przypisaną pewną prędkość; w danej jednostce czasu, uczestnik zmienia swoją pozycję o odległość zbliżoną do tej wynikającej z jego prędkości.
 * Uczestnicy ruchu drogowego podejmują decyzję o zmianie prędkości na podstawie wiedzy o swojej aktualnej pozycji i prędkości oraz pozycji i prędkości pozostałych uczestników ruchu drogowego.
 * Każdy z uczestników ruchu drogowego powinien mieć wyspecyfikowany poprzez pewne parametry profil (przykładowo: kierowca jadący bardziej agresywnie, kierowca zawsze ustępujący na skrzyżowaniu).
 * Żaden z uczestników ruchu drogowego nie powinien posiadać wiedzy o profilu innego kierowcy.
+* Każdy uczestnik ruchu podejmuje samodzielne decyzje.
 
 ### Założenia technologiczne
 System powinien zostać zrealizowany w oparciu o JAVA Agent DEvelopment Framework. Interfejs graficzny powinien zostać zrealizowany w oparciu o technologię Java FX. Każdy uczestnik ruchu drogowego powinien odpowiadać jednemu agentowi (obiektowi klasy rozszerzajacej jade.core.Agent).
