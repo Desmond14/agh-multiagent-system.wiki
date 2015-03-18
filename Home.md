@@ -23,10 +23,11 @@ pozostałych uczestników o tym, o ile porusza się do przodu (i czy w ogóle). 
 System powinien zostać zrealizowany w oparciu o JAVA Agent DEvelopment Framework. Interfejs graficzny powinien zostać zrealizowany w oparciu o technologię Java FX. Każdy uczestnik ruchu drogowego powinien odpowiadać jednemu agentowi (obiektowi klasy rozszerzajacej jade.core.Agent).
 
 ### Planowane funkcjonalności:
-Możliwość tworzenia profili uczestników ruchu drogowego w oparciu o predefiniowane parametry.
-Możliwość wyboru procentowej ilości uczestników ruchu drogowego spośród predefiniowanych profili oraz profili stworzonych przez użytkownika systemu.
-Dostarczenie wizualizacji ruchu drogowego dla zdefiniowanej puli uczestników.
-Możliwość zbierania statystyk do pliku tekstowego
+* Możliwość tworzenia profili uczestników ruchu drogowego w oparciu o predefiniowane parametry.
+* Możliwość wyboru procentowej ilości uczestników ruchu drogowego spośród predefiniowanych profili oraz profili stworzonych przez użytkownika systemu.
+* Możliwość ustalania ogólnej liczby uczestników ruchu drogowego
+* Dostarczenie wizualizacji ruchu drogowego dla zdefiniowanej puli uczestników.
+* Możliwość zbierania statystyk do pliku tekstowego
 
 ### Harmonogram prac
 1. Hello World w technologii Jade, prosta animacja skrzyżowania bez połączenia z backendem. (19.03-26.03)
