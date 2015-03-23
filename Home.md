@@ -39,4 +39,11 @@ System powinien zostać zrealizowany w oparciu o JAVA Agent DEvelopment Framewor
 7. ?
 8. [Opcjonalnie] Dodanie dodatkowego pasa ruchu na każdym kierunku, możliwość zmiany pasa.
 9. [Opcjonalnie] Implementacja skrętu w prawo
-10. [Opcjonalnie] Implementacja skrętu w lewo
+10. [Opcjonalnie] Implementacja skręt
+
+
+## Notatki ze spotkań
+
+### Spotkanie 19.03.2015
+Poniżej znajduje się prosty rysunek przedstawiający skrzyżowanie, do którego zbliżają się dwa pojazdy - agenci. Ponieważ ustaliliśmy, że czas jest dyskretny, a przestrzeń ciągła oznacza to, że pojazd wykonując ruch w danej jednostce czasu zajmuje miejsce od punktu początkowego, w jakim ruch rozpoczął do punktu końcowego. Jeśli miejsca zajmowanego przez samochody naniosą się na siebie, oznacza to, że dojdzie do kolizji.
+![Rysunek poglądowy](http://i.imgur.com/VVifRU0.png)
