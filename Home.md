@@ -47,3 +47,10 @@ System powinien zostać zrealizowany w oparciu o JAVA Agent DEvelopment Framewor
 ### Spotkanie 19.03.2015
 Poniżej znajduje się prosty rysunek przedstawiający skrzyżowanie, do którego zbliżają się dwa pojazdy - agenci. Ponieważ ustaliliśmy, że czas jest dyskretny, a przestrzeń ciągła oznacza to, że pojazd wykonując ruch w danej jednostce czasu zajmuje miejsce od punktu początkowego, w jakim ruch rozpoczął do punktu końcowego. Jeśli miejsca zajmowanego przez samochody naniosą się na siebie, oznacza to, że dojdzie do kolizji.
 ![Rysunek poglądowy](http://i.imgur.com/VVifRU0.png)
+
+Do wykonania:
+* zapoznanie się z technologią JADE
+* utworzenie dwóch agentów z ustalonymi profilami zachowania (agresywny, ostrożny, itp.)
+* utworzenie struktury danych opisującej sieć ulic - początkowo proste skrzyżowanie
+* silnik, który będzie uzyskiwał komunikaty od agentów, by ich narysować oraz zmieniać ich położenie, wyświetlać animację oznaczającą kolizję
+* rodzaj superwizera, który będzie śledził, czy ktoś w kogoś wjechał
